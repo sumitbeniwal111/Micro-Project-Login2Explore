@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    padding: 40px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-box {
+    width: 380px;
+    background: white;
+    margin: auto;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px #b3d7ff;
+}
+
+button {
+    width: 32%;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#saveBtn {
+    background: #28a745;
+}
+
+#saveBtn:hover {
+    background: #218838;
+}
+
+#updateBtn {
+    background: #ffc107;
+    color: #333;
+}
+
+#updateBtn:hover {
+    background: #e0a800;
+}
+
+#resetBtn {
+    background: #dc3545;
+}
+
+#resetBtn:hover {
+    background: #c82333;
+}
+
+button:disabled {
+    background: #bbb !important;
+    cursor: not-allowed;
+}
+
+.btn-row {
+    display: flex;
+    justify-content: space-between;
+}

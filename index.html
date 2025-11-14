@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Enrollment Form</title>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://login2explore.com/jpdb/resources/js/0.0.3/jpdb-commons.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="index.js"></script>
+</head>
+
+<body onload="resetForm()">
+
+<h2>Student Enrollment Form</h2>
+
+<div class="form-box">
+
+    <label>Roll No:</label>
+    <input type="text" id="roll" inputmode="numeric" pattern="[0-9]*" onblur="checkRoll()" onkeydown="nextField(event, 'name')">
+
+    <label>Full Name:</label>
+    <input type="text" id="name" disabled onkeydown="nextField(event, 'class')">
+
+    <label>Class:</label>
+    <input type="text" id="class" disabled onkeydown="nextField(event, 'bdate')">
+
+    <label>Birth Date:</label>
+    <input type="date" id="bdate" disabled onkeydown="nextField(event, 'addr')">
+
+    <label>Address:</label>
+    <input type="text" id="addr" disabled onkeydown="nextField(event, 'edate')">
+
+    <label>Enrollment Date:</label>
+    <input type="date" id="edate" disabled onkeydown="nextField(event, 'saveBtn')">
+
+    <div class="btn-row">
+        <button id="saveBtn" onclick="saveData()" disabled>Save</button>
+        <button id="updateBtn" onclick="changeData()" disabled>Update</button>
+        <button id="resetBtn" onclick="resetForm()" disabled>Reset</button>
+    </div>
+
+</div>
+
+</body>
+</html>
